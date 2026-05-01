@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(148, 135, 135);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 650px;
+    color: black;
+    border: 1px solid rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, rgba(255,200,150,0.95), rgba(150,200,255,0.95));
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    border-radius: 8px;
+}
+#taskInput{
+   margin-bottom: 8px;
+   border: black;
+}
+#addTaskButton{
+   margin-top: 8px;
+   border: black;
+   background-color: lightblue;
+   cursor: pointer;
+}
